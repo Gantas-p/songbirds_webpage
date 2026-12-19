@@ -11,7 +11,7 @@ export default function About() {
 
         <img
           className="about__photo"
-          src="/images/claire.jpg"
+          src="/images/claire2.jpg"
           alt="Claire, who leads Histon Songbirds"
           width="480"
           height="480"

@@ -115,7 +115,7 @@ plus the social share image below.
 
 ### Claire’s photo in About me
 
-The round photo in About me is **`public/images/claire.jpg`**. To change it,
+The round photo in About me is **`public/images/claire2.jpg`**. To change it,
 replace that file and keep the same name. Use a square photo with the face in
 the middle (it is shown as a circle), about 480 × 480 pixels — a full-size
 phone photo is far bigger than needed and slows the page down.
