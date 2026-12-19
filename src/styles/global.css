@@ -251,6 +251,7 @@ main {
 .hero__title {
   font-size: clamp(2.3rem, 1.7rem + 3vw, 3.4rem);
   line-height: 1.08;
+  text-wrap: balance;
 }
 
 /* "Community Singing Circles": same heading, on its own line, smaller and
@@ -275,14 +276,23 @@ main {
   height: auto;
 }
 
+/* Phones and small tablets: one centred column, the heading above the logo,
+   both centred in the screen. */
 @media (max-width: 51.99rem) {
+  .hero__inner {
+    justify-items: center;
+    text-align: center;
+    gap: 1.25rem;
+  }
+
   .hero__media {
-    max-width: 24rem;
-    margin-inline: auto;
+    width: 100%;
+    max-width: 22rem;
   }
 
   .hero__media img {
     max-width: 100%;
+    margin-inline: auto;
   }
 }
 
