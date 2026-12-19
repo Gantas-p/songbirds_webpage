@@ -33,7 +33,7 @@ export default function About() {
         <p>
           I am in the process of training as a song leader with Singing Mamas
           and hope to start a mother and baby group in 2027. This will be a
-          Singing circle for mothers and carers who can come with or without
+          singing circle for mothers and carers who can come with or without
           their children.
         </p>
       </div>
