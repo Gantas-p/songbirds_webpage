@@ -330,6 +330,10 @@ main {
   text-wrap: balance;
 }
 
+.circle__desc {
+  font-style: italic;
+}
+
 .circle__cta {
   margin-top: 1rem;
 }

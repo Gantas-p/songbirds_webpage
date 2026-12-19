@@ -14,7 +14,7 @@ export default function Circles() {
             <h3 className="circle__name">
               Women’s Singing circle | Monday evenings · Histon CB24
             </h3>
-            <p>
+            <p className="circle__desc">
               A relaxed evening of singing together for women. No experience, no
               auditions, no need to read music. Come as you are, sing, and go
               home feeling lighter. Open to all with lived experience as a
@@ -32,7 +32,7 @@ export default function Circles() {
             <h3 className="circle__name">
               Mother/Carer and baby circle | Starting early 2027 · Histon CB24
             </h3>
-            <p>
+            <p className="circle__desc">
               Friendly day time singing circle with space for you and your
               little one. I will set out a comfortable mat for babies with a
               range of baby- toddler toys. We will sing a range of gentle and
