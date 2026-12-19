@@ -288,6 +288,12 @@ main {
 
 /* --- singing circles ------------------------------------------------- */
 
+/* A little wider than the other sections, so each card's title (name, when
+   and where) fits on one line on a laptop screen. */
+.circles .section__body {
+  max-width: 48rem;
+}
+
 /* One card per group, on the plain page colour so they lift off the tinted
    section background. */
 .circles__list {
@@ -316,16 +322,12 @@ main {
   font-weight: 600;
 }
 
+/* Name, when and where in one title. On narrow screens it wraps; balance
+   splits the lines evenly instead of leaving one word on its own. */
 .circle__name {
-  font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.6rem);
-}
-
-.circle .circle__facts {
-  margin-top: 0.3rem;
   margin-bottom: 1.1rem;
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  color: var(--accent-strong);
+  font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.6rem);
+  text-wrap: balance;
 }
 
 .circle__cta {

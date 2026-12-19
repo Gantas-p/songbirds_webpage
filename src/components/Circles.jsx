@@ -1,7 +1,7 @@
 import CtaButton from './CtaButton'
 
-// The groups Claire runs. Each circle is its own block: a name, when and
-// where, a description, the cost, and a button. To add a new group, copy one
+// The groups Claire runs. Each circle is its own block: a title (name, when
+// and where), a description, the cost, and a button. To add a new group, copy one
 // whole <article> … </article> block and change the words.
 export default function Circles() {
   return (
@@ -11,8 +11,9 @@ export default function Circles() {
 
         <div className="circles__list">
           <article className="circle">
-            <h3 className="circle__name">Women’s Singing circle</h3>
-            <p className="circle__facts">Monday evenings · Histon CB24</p>
+            <h3 className="circle__name">
+              Women’s Singing circle | Monday evenings · Histon CB24
+            </h3>
             <p>
               A relaxed evening of singing together for women. No experience, no
               auditions, no need to read music. Come as you are, sing, and go
@@ -28,8 +29,9 @@ export default function Circles() {
           </article>
 
           <article className="circle">
-            <h3 className="circle__name">Mother/Carer and baby circle</h3>
-            <p className="circle__facts">Starting early 2027 · Histon CB24</p>
+            <h3 className="circle__name">
+              Mother/Carer and baby circle | Starting early 2027 · Histon CB24
+            </h3>
             <p>
               Friendly day time singing circle with space for you and your
               little one. I will set out a comfortable mat for babies with a
