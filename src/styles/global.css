@@ -208,14 +208,32 @@ main {
 
 /* --- hero -------------------------------------------------------------- */
 
+/* The hero fills the first screen under the sticky header, so the next
+   section only appears once you scroll. --header-h is a little under the
+   header's real height: if it is off, the hero runs slightly past the bottom
+   of the screen rather than letting the next section peek in. svh is the
+   phone-friendly screen height (ignores the browser bar sliding in and out);
+   min-height lets a short screen grow the hero instead of cutting it off. */
 .hero {
-  padding: clamp(2.75rem, 1.5rem + 5vw, 4.5rem) var(--space)
-    clamp(2.5rem, 1.5rem + 4vw, 3.75rem);
+  --header-h: 4rem;
+  display: grid;
+  align-items: center;
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h));
+  padding: clamp(2rem, 1rem + 4vw, 3.5rem) var(--space);
   background: linear-gradient(180deg, var(--surface), var(--bg) 85%);
   border-bottom: 1px solid var(--line);
 }
 
+/* On phones the menu wraps under the name, so the header is taller. */
+@media (max-width: 51.99rem) {
+  .hero {
+    --header-h: 6rem;
+  }
+}
+
 .hero__inner {
+  width: 100%;
   max-width: var(--content);
   margin-inline: auto;
   display: grid;
@@ -235,15 +253,17 @@ main {
   line-height: 1.08;
 }
 
-/* "| Community Singing Circles" — same heading, quieter. The bar is only a
-   visual divider; screen readers skip it. */
-.hero__title-sep {
-  color: var(--accent);
-  font-weight: 400;
-}
-
+/* "Community Singing Circles": same heading, on its own line, smaller and
+   quieter. Small enough to fit on one line beside the logo; on narrow phones
+   it may wrap, and balance splits it evenly instead of leaving one word on
+   its own. */
 .hero__title-sub {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: clamp(1.45rem, 1.1rem + 1.4vw, 2.1rem);
+  line-height: 1.2;
   color: var(--text-muted);
+  text-wrap: balance;
 }
 
 /* Cap the logo and keep it to the inner (text) side of its column, so the two
@@ -251,13 +271,13 @@ main {
 .hero__media img {
   display: block;
   width: 100%;
-  max-width: 28rem;
+  max-width: 32rem;
   height: auto;
 }
 
 @media (max-width: 51.99rem) {
   .hero__media {
-    max-width: 22rem;
+    max-width: 24rem;
     margin-inline: auto;
   }
 
