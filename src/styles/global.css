@@ -340,13 +340,21 @@ main {
 
 /* --- about ---------------------------------------------------------- */
 
-/* Round photo of Claire (an empty circle until the photo is added). */
+/* Round photo of Claire (an empty circle until the photo is added), on the
+   right with the text flowing around its curve. Smaller on phones so the
+   text beside it still has room. flow-root keeps the photo inside the
+   section if the text is ever shorter than it. */
+.about .section__body {
+  display: flow-root;
+}
+
 .about__photo {
-  display: block;
-  width: 10rem;
-  height: 10rem;
-  margin-bottom: 1.75rem;
+  float: right;
+  width: clamp(6.5rem, 4rem + 10vw, 10rem);
+  height: clamp(6.5rem, 4rem + 10vw, 10rem);
+  margin: 0.25rem 0 1rem clamp(1rem, 0.5rem + 2vw, 1.75rem);
   border-radius: 50%;
+  shape-outside: circle(50%);
   background: var(--surface-deep);
   object-fit: cover;
 }
