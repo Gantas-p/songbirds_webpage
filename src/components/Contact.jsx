@@ -1,5 +1,4 @@
 import ContactForm from './ContactForm'
-import SocialLinks from './SocialLinks'
 
 export default function Contact() {
   return (
@@ -12,8 +11,6 @@ export default function Contact() {
         </p>
 
         <ContactForm />
-
-        <SocialLinks className="contact__social" />
       </div>
     </section>
   )

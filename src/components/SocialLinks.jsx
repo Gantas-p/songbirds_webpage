@@ -1,9 +1,8 @@
 import { SITE, SOCIAL } from '../config'
 
-// The social links from src/config.js, used in About me, Get in touch and the
-// footer. Instagram shows as its familiar icon (the camera on the colourful
-// square); Facebook, if added, shows as a plain text link. Empty links are
-// hidden.
+// The social links from src/config.js, used in About me and the footer.
+// Instagram shows as its familiar icon (the camera on the colourful square);
+// Facebook, if added, shows as a plain text link. Empty links are hidden.
 export default function SocialLinks({ className = '' }) {
   const socials = [
     SOCIAL.instagram && { key: 'instagram', href: SOCIAL.instagram },

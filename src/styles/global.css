@@ -542,10 +542,6 @@ main {
   color: var(--text);
 }
 
-.contact__social {
-  margin-top: 1.75rem;
-}
-
 /* --- social links ----------------------------------------------------- */
 
 .social {
