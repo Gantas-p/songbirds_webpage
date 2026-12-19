@@ -115,16 +115,10 @@ plus the social share image below.
 
 ### Claire’s photo in About me
 
-The About me section has an empty round space for a photo. When it is ready:
-
-1. Put it in **`public/images/`** (a `.jpg`, under about 500 KB). A square-ish
-   photo works best — it is shown as a circle.
-2. In `src/components/About.jsx`, replace the line
-   `<div className="about__photo" aria-hidden="true" />` with:
-
-   ```jsx
-   <img className="about__photo" src="/images/your-photo.jpg" alt="Claire" />
-   ```
+The round photo in About me is **`public/images/claire.jpg`**. To change it,
+replace that file and keep the same name. Use a square photo with the face in
+the middle (it is shown as a circle), about 480 × 480 pixels — a full-size
+phone photo is far bigger than needed and slows the page down.
 
 ### Other photos
 

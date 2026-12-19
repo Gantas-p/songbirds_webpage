@@ -9,10 +9,14 @@ export default function About() {
       <div className="section__body">
         <h2>About me</h2>
 
-        {/* Space for Claire's photo. When it is ready, put it in
-            public/images/ and replace this line with:
-            <img className="about__photo" src="/images/your-photo.jpg" alt="Claire" /> */}
-        <div className="about__photo" aria-hidden="true" />
+        <img
+          className="about__photo"
+          src="/images/claire.jpg"
+          alt="Claire, who leads Histon Songbirds"
+          width="480"
+          height="480"
+          loading="lazy"
+        />
 
         <p>
           Hi, I’m Claire- Histon based mum of two who likes to sing.

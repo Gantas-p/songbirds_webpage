@@ -340,10 +340,9 @@ main {
 
 /* --- about ---------------------------------------------------------- */
 
-/* Round photo of Claire (an empty circle until the photo is added), on the
-   right with the text flowing around its curve. Smaller on phones so the
-   text beside it still has room. flow-root keeps the photo inside the
-   section if the text is ever shorter than it. */
+/* Round photo of Claire, on the right with the text flowing around its
+   curve. Smaller on phones so the text beside it still has room. flow-root
+   keeps the photo inside the section if the text is ever shorter than it. */
 .about .section__body {
   display: flow-root;
 }
