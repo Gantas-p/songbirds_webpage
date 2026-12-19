@@ -14,7 +14,7 @@ export default function Circles() {
             <h3 className="circle__name">Women’s Singing circle</h3>
             <p className="circle__facts">Monday evenings · Histon CB24</p>
             <p>
-              A relaxed evening of singing together for women. No experience, no
+              A relaxed evening of singing together for women. No experience needed, no
               auditions, no need to read music. Come as you are, sing, and go
               home feeling lighter. Open to all with lived experience as a
               woman. All voices welcome.
