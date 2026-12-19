@@ -1,21 +1,27 @@
-import { SITE, VENUE } from '../config'
+import { SITE, SOCIAL } from '../config'
 
 export default function Footer() {
-  const year = new Date().getFullYear()
+  const socials = [
+    SOCIAL.instagram && { label: 'Instagram', href: SOCIAL.instagram },
+    SOCIAL.facebook && { label: 'Facebook', href: SOCIAL.facebook },
+  ].filter(Boolean)
 
   return (
     <footer className="site-footer">
       <p className="site-footer__line">
-        {SITE.name} — a singing group for women in {VENUE.locality},
-        Cambridgeshire.
+        {SITE.name} - community singing circles
       </p>
-      <p className="site-footer__meta">
-        We meet at{' '}
-        <a href={VENUE.mapUrl} target="_blank" rel="noopener noreferrer">
-          {VENUE.name}, {VENUE.locality}
-        </a>
-        . © {year} {SITE.name}.
-      </p>
+      {socials.length > 0 && (
+        <ul className="site-footer__social">
+          {socials.map(({ label, href }) => (
+            <li key={label}>
+              <a href={href} target="_blank" rel="noopener noreferrer">
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </footer>
   )
 }

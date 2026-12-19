@@ -173,23 +173,6 @@ h3 {
   color: var(--text);
 }
 
-/* The Book link is the last item in the menu, so it flows right after
-   "Contact" and wraps with the rest instead of floating off on its own. */
-.site-header__nav a.site-header__book {
-  background: var(--accent-strong);
-  color: #fff;
-  font-size: 0.9rem;
-  line-height: 1;
-  padding: 0.45rem 0.95rem;
-  border-radius: 999px;
-  transition: background 150ms ease;
-}
-
-.site-header__nav a.site-header__book:hover {
-  background: var(--text);
-  color: #fff;
-}
-
 /* --- shared section layout -------------------------------------------- */
 
 main {
@@ -252,82 +235,94 @@ main {
   line-height: 1.08;
 }
 
-.hero__subtitle {
-  margin-top: 0.7rem;
-  font-family: var(--font-heading);
-  font-size: clamp(1.1rem, 1rem + 0.6vw, 1.35rem);
+/* "| Community Singing Circles" — same heading, quieter. The bar is only a
+   visual divider; screen readers skip it. */
+.hero__title-sep {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.hero__title-sub {
   color: var(--text-muted);
 }
 
-.hero__rule {
-  width: 3rem;
-  height: 1px;
-  margin: 1.4rem 0;
-  border: 0;
-  background: var(--accent);
-  opacity: 0.55;
-}
-
-.hero__lede {
-  max-width: 44ch;
-  color: var(--text-muted);
-  font-size: 1.05rem;
-}
-
-.hero__meta {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1.1rem;
-  margin-top: 1.6rem;
-}
-
-.hero__facts {
-  font-family: var(--font-heading);
-  font-size: 1.15rem;
-  line-height: 1.4;
-  color: var(--text);
-}
-
-.hero__facts-muted {
-  display: block;
-  margin-top: 0.1rem;
-  font-family: var(--font-body);
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-
-/* In the hero the booking note is grouped tight with the facts, so drop the
-   standalone-panel look it has elsewhere. */
-.hero__meta .cta-pending {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: none;
-  font-size: 0.95rem;
-  text-align: left;
-}
-
-/* Cap the illustration and keep it to the inner (text) side of its column, so
-   the two halves sit close together rather than leaving a gap down the middle. */
+/* Cap the logo and keep it to the inner (text) side of its column, so the two
+   halves sit close together rather than leaving a gap down the middle. */
 .hero__media img {
   display: block;
   width: 100%;
-  max-width: 21rem;
+  max-width: 28rem;
   height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: contain;
 }
 
 @media (max-width: 51.99rem) {
   .hero__media {
-    max-width: 17rem;
+    max-width: 22rem;
     margin-inline: auto;
   }
 
   .hero__media img {
     max-width: 100%;
   }
+}
+
+/* --- singing circles ------------------------------------------------- */
+
+/* One card per group, on the plain page colour so they lift off the tinted
+   section background. */
+.circles__list {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.circle {
+  padding: clamp(1.25rem, 1rem + 1.5vw, 2rem);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.circle p {
+  color: var(--text-muted);
+}
+
+.circle p + p {
+  margin-top: 1rem;
+}
+
+.circle strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.circle__name {
+  font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.6rem);
+}
+
+.circle .circle__facts {
+  margin-top: 0.3rem;
+  margin-bottom: 1.1rem;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--accent-strong);
+}
+
+.circle__cta {
+  margin-top: 1rem;
+}
+
+/* --- about ---------------------------------------------------------- */
+
+/* Round photo of Claire (an empty circle until the photo is added). */
+.about__photo {
+  display: block;
+  width: 10rem;
+  height: 10rem;
+  margin-bottom: 1.75rem;
+  border-radius: 50%;
+  background: var(--surface-deep);
+  object-fit: cover;
 }
 
 /* --- call to action -------------------------------------------------- */
@@ -356,6 +351,13 @@ main {
   color: #fff;
 }
 
+/* Secondary button (e.g. "Contact me"): outlined rather than filled. */
+.cta--quiet {
+  background: transparent;
+  color: var(--accent-strong);
+  box-shadow: inset 0 0 0 1px var(--accent-strong);
+}
+
 .cta-pending {
   display: block;
   max-width: 46ch;
@@ -368,26 +370,17 @@ main {
   color: var(--text-muted);
 }
 
-/* The "Join us" button sits straight after a paragraph, so it needs its own
-   top margin (the hero and contact form space their buttons with flex gap).
-   Matches the gap .cta-pending already leaves. */
-.join__cta {
-  margin-top: 1.75rem;
-}
+/* --- faq ----------------------------------------------------------- */
 
-/* --- definition lists (when & where, faq) -------------------------- */
-
-/* Both lists use the same treatment: the term is a bold serif label, the
-   value is smaller, muted, and indented under a soft left rule; pairs are
-   separated by space rather than hairline dividers. */
-.details,
+/* The question is a bold serif label, the answer is smaller, muted, and
+   indented under a soft left rule; pairs are separated by space rather than
+   hairline dividers. */
 .faq__list {
   display: grid;
   gap: 2.5rem;
   margin-top: 1.5rem;
 }
 
-.details dt,
 .faq__item dt {
   font-family: var(--font-heading);
   font-size: 1.2rem;
@@ -397,18 +390,12 @@ main {
   margin-bottom: 0.5rem;
 }
 
-.details dd,
 .faq__item dd {
   margin: 0;
   padding-left: 1rem;
   border-left: 2px solid var(--line);
   font-size: 1rem;
   color: var(--text-muted);
-}
-
-.details address {
-  font-style: normal;
-  margin-bottom: 0.35rem;
 }
 
 /* --- footer --------------------------------------------------------- */
@@ -427,10 +414,15 @@ main {
   margin-inline: auto;
 }
 
-.site-footer__meta {
+.site-footer__social {
   margin-top: 0.75rem;
-  font-size: 0.9rem;
-  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
 }
 
 /* --- contact form -------------------------------------------------- */

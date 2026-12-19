@@ -9,28 +9,24 @@
 export const SITE = {
   name: 'Histon Songbirds',
   // Short line that sits under the name. Keep it calm and plain.
-  tagline: 'A women’s singing group in Histon, near Cambridge',
+  tagline: 'Community singing circles in Histon, near Cambridge',
   // The live address of the site. Used for SEO links — change only if the
   // domain changes.
   url: 'https://histonsongbirds.com',
   locale: 'en_GB',
 }
 
-// When the group meets. Free text is shown on the page; the machine-readable
-// fields feed Google's structured data, so keep them accurate.
+// When the Women’s Singing circle meets. These feed Google's structured data
+// (they are not shown on the page), so keep them accurate.
 export const SESSION = {
-  // Shown to visitors:
-  dayText: 'Mondays',
-  timeText: '7:30pm',
-  termText: 'during Cambridgeshire school term time',
-  arriveText: 'Doors open at 7:15pm',
-  // Machine-readable (24-hour, used for search engines):
+  // 24-hour times:
   startTime: '19:30',
   endTime: '21:00',
   weekday: 'https://schema.org/Monday',
 }
 
-// Where the group meets.
+// Where the Women’s Singing circle meets. Used in Google's structured data; the
+// address is not shown on the page (the booking page has venue details).
 export const VENUE = {
   name: 'St Andrew’s Centre',
   streetAddress: 'School Hill',
@@ -51,11 +47,11 @@ export const FORMSPREE_ID = 'xbgjlpwl'
 
 // The booking page (currently TicketTailor). Paste the full link between the
 // quotes. While it is empty, the site shows a calm "Booking opens soon" note
-// and hides the Book buttons instead of showing a broken link.
-export const BOOKING_URL = 'https://buytickets.at/histonsongbirds'
+// and hides the Book button instead of showing a broken link.
+export const BOOKING_URL = 'https://www.tickettailor.com/events/histonsongbirds'
 
 // Social pages, if/when they exist. Leave as empty strings to hide them.
 export const SOCIAL = {
-  instagram: '',
+  instagram: 'https://www.instagram.com/histonsongbirds/',
   facebook: '',
 }

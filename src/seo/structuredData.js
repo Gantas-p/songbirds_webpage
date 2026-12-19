@@ -36,9 +36,9 @@ const organization = {
 
 const event = {
   '@type': 'Event',
-  name: `${SITE.name} — weekly singing session`,
+  name: `${SITE.name} — Women’s Singing circle`,
   description:
-    'A calm, welcoming weekly singing session for women and mothers. No experience or audition needed.',
+    'A relaxed weekly evening of singing together for women. No experience, no auditions, no need to read music.',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
   eventStatus: 'https://schema.org/EventScheduled',
   location: place,

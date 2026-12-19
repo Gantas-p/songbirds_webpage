@@ -20,33 +20,23 @@ has a note above it explaining what it is. The important ones:
 Find this line:
 
 ```js
-export const BOOKING_URL = 'https://buytickets.at/histonsongbirds'
+export const BOOKING_URL = 'https://www.tickettailor.com/events/histonsongbirds'
 ```
 
 Paste the new booking page address between the quotes (currently a
-TicketTailor page). If you set it to `''` (empty), the site hides the Book
-buttons and shows a calm "Booking opens soon" note instead — nothing breaks.
-As soon as there's a link, every "Book" button on the page and in the header
-points to it.
+TicketTailor page). It is used by the "Book your place" button on the Women’s
+Singing circle. If you set it to `''` (empty), the site hides that button and
+shows a calm "Booking opens soon" note instead — nothing breaks.
 
-### Change the day or time
+### Change the day, time or venue
 
-In the `SESSION` block:
+The days, times and costs shown to visitors are written in the Singing Circles
+section (`src/components/Circles.jsx`, see section 3).
 
-```js
-dayText: 'Mondays',
-timeText: '7:30pm',
-```
-
-If you change the time, **also** update the 24-hour version just below it
-(`startTime: '19:30'`) — that one is what Google reads. 7:30pm is `19:30`,
-8pm is `20:00`, and so on.
-
-### Change the venue or address
-
-In the `VENUE` block — the group meets at St Andrew’s Centre, School Hill,
-Histon, Cambridge CB24 9JE. Change any field there and it updates on the page,
-in the map link, and in the information Google reads.
+The `SESSION` and `VENUE` blocks in `config.js` are not shown on the page —
+they tell Google when and where the Women’s Singing circle meets. If the time
+or venue changes, update them too. Times are 24-hour: 7:30pm is `19:30`, 8pm is
+`20:00`, and so on.
 
 ### The contact form
 
@@ -68,7 +58,7 @@ no email address on the page.
 ### Add an Instagram or Facebook page
 
 In the `SOCIAL` block, paste the full address between the quotes. Links appear in
-the Contact section automatically. Leave them empty to hide them.
+the Contact section and the footer automatically. Leave them empty to hide them.
 
 ---
 
@@ -94,23 +84,25 @@ an apostrophe, use the curly one (`’`) so it doesn't clash — for example
 
 ---
 
-## 3. The main paragraphs (welcome, about us, etc.)
+## 3. The main paragraphs (heading, singing circles, about me, etc.)
 
 Each section of the page is a file in **`src/components/`**:
 
 | Section on the page | File |
 | --- | --- |
-| Top welcome / heading | `Hero.jsx` |
-| About us | `About.jsx` |
-| When & where | `WhenWhere.jsx` |
-| Join us | `Join.jsx` |
+| Top heading and logo | `Hero.jsx` |
+| Singing Circles (one block per group) | `Circles.jsx` |
+| About me | `About.jsx` |
 | Get in touch | `Contact.jsx` |
 | Bottom footer line | `Footer.jsx` |
 
 Open the file and edit the sentences between the `>` and `<` marks. Don't touch
 the lines with `<` and `/>` and `className` — just the readable text.
 
-The **About us** paragraphs are the most worth getting right: that section is
+To add a new group, copy one whole `<article>` … `</article>` block in
+`Circles.jsx` and change the words.
+
+The **About me** paragraphs are the most worth getting right: that section is
 what someone reads when they find the group through a search, and it is what
 search engines use to understand what Histon Songbirds is.
 
@@ -118,9 +110,25 @@ search engines use to understand what Histon Songbirds is.
 
 ## 4. Photos
 
-The only image on the page right now is the songbirds illustration in the hero
-(`public/images/hero-songbirds.png`) and the social share image below. To add a
-photo to a section — for example under the About paragraphs:
+The main image is the logo in the hero (`public/images/communitylogo.png`),
+plus the social share image below.
+
+### Claire’s photo in About me
+
+The About me section has an empty round space for a photo. When it is ready:
+
+1. Put it in **`public/images/`** (a `.jpg`, under about 500 KB). A square-ish
+   photo works best — it is shown as a circle.
+2. In `src/components/About.jsx`, replace the line
+   `<div className="about__photo" aria-hidden="true" />` with:
+
+   ```jsx
+   <img className="about__photo" src="/images/your-photo.jpg" alt="Claire" />
+   ```
+
+### Other photos
+
+To add a photo to a section — for example under the About paragraphs:
 
 1. Put the image file in **`public/images/`**. Use a `.jpg`, keep it under about
    500 KB, and around 1600 pixels wide is plenty.

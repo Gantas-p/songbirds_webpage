@@ -4,16 +4,16 @@ import { buildStructuredData } from './structuredData'
 
 // The page's <title>, description and social-share tags — what Google and
 // other sites read when they list or preview this page. The wording is tuned
-// so people searching for a women's or mothers' singing group near Histon and
-// Cambridge find it. The structured data (for rich search results) is rendered
+// so people searching for a community, women's or mother-and-baby singing
+// group near Histon and Cambridge find it. The structured data (for rich search results) is rendered
 // separately, in the page body, by <StructuredData /> below.
 
-const TITLE = 'Histon Songbirds | Women’s Singing Group in Histon, Cambridge'
+const TITLE = 'Histon Songbirds | Community Singing Circles in Histon, Cambridge'
 
 const DESCRIPTION =
-  'A calm, welcoming singing group for women and mothers in Histon, near Cambridge. ' +
-  'We meet on Monday evenings at St Andrew’s Centre during term time. ' +
-  'No experience or audition needed — just come and sing.'
+  'Community singing circles in Histon, near Cambridge: a relaxed women’s ' +
+  'singing circle on Monday evenings, and a mother/carer and baby circle ' +
+  'starting in early 2027. No experience, no auditions, no need to read music.'
 
 const OG_IMAGE = `${SITE.url}/og-image.png`
 

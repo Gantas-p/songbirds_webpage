@@ -1,9 +1,8 @@
 import { Seo, StructuredData } from './seo/Seo'
 import SiteHeader from './components/SiteHeader'
 import Hero from './components/Hero'
+import Circles from './components/Circles'
 import About from './components/About'
-import WhenWhere from './components/WhenWhere'
-import Join from './components/Join'
 import Faq from './components/Faq'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -18,9 +17,8 @@ export default function App() {
       <SiteHeader />
       <main id="main">
         <Hero />
+        <Circles />
         <About />
-        <WhenWhere />
-        <Join />
         <Faq />
         <Contact />
       </main>

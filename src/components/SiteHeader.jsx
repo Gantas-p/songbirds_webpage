@@ -1,12 +1,12 @@
-import { SITE, BOOKING_URL } from '../config'
+import { SITE } from '../config'
 
-// A quiet header: the group's name, a short in-page menu, and a Book link at
-// the end of it. On small screens the menu sits below the name and wraps. No
-// dropdowns, no JavaScript.
+// A quiet header: the group's name and a short in-page menu. On small screens
+// the menu sits below the name and wraps. No dropdowns, no JavaScript. Booking
+// lives with each group in the Singing Circles section, since there is more
+// than one.
 const LINKS = [
-  { href: '#about', label: 'About' },
-  { href: '#when-where', label: 'When & where' },
-  { href: '#join', label: 'Join' },
+  { href: '#circles', label: 'Singing circles' },
+  { href: '#about', label: 'About me' },
   { href: '#faq', label: 'Questions' },
   { href: '#contact', label: 'Contact' },
 ]
@@ -27,18 +27,6 @@ export default function SiteHeader() {
                 <a href={href}>{label}</a>
               </li>
             ))}
-            {BOOKING_URL && (
-              <li>
-                <a
-                  className="site-header__book"
-                  href={BOOKING_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Book
-                </a>
-              </li>
-            )}
           </ul>
         </nav>
       </div>

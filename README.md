@@ -43,7 +43,7 @@ src/
   config.js                ← site settings: booking link, Formspree id, venue, times
   data/faq.js              ← the FAQ questions and answers
   App.jsx                  page layout: which sections appear, in what order
-  components/              one file per section (Hero, About, WhenWhere, …)
+  components/              one file per section (Hero, Circles, About, …)
   seo/Seo.jsx              <title>, description, social tags
   seo/structuredData.js    builds the Google structured data from config + faq
   styles/global.css        all styling; colours are the variables at the top
