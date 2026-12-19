@@ -35,8 +35,8 @@ export default function Circles() {
             <p className="circle__desc">
               Friendly day time singing circle with space for you and your
               little one. There is a comfortable mat for babies with a
-              range of baby- toddler toys. We sing a range of gentle and
-              uplifting harmonies and rounds, all taught by ear on the day.
+              range of baby- toddler toys. We sing gentle and
+              uplifting songs includingharmonies and rounds, all taught by ear on the day.
               Sessions will last 1.5 hours with approximately 1 hour for singing
               and 30 mins for tea/coffee and cake.
             </p>
