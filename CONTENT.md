@@ -58,7 +58,7 @@ no email address on the page.
 ### Add an Instagram or Facebook page
 
 In the `SOCIAL` block, paste the full address between the quotes. Links appear in
-the Contact section and the footer automatically. Leave them empty to hide them.
+the About me and Contact sections and the footer automatically (Instagram shows as its icon). Leave them empty to hide them.
 
 ---
 

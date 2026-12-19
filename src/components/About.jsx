@@ -1,3 +1,5 @@
+import SocialLinks from './SocialLinks'
+
 // Claire's introduction. This section is also the main place search engines
 // learn what Histon Songbirds is, so the copy names plainly what it is and who
 // it is for. Edit the words to sound like you — just keep it warm and clear.
@@ -36,6 +38,8 @@ export default function About() {
           singing circle for mothers and carers who can come with or without
           their children.
         </p>
+
+        <SocialLinks className="about__social" />
       </div>
     </section>
   )
